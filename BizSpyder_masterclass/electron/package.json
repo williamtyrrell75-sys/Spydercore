@@ -1,0 +1,22 @@
+{
+  "name": "bizspyder-app",
+  "version": "1.0.0",
+  "description": "BizSpyder AI Desktop",
+  "main": "src/main.js",
+  "author": "BizSpyder Labs",
+  "license": "Proprietary",
+  "scripts": {
+    "postinstall": "electron-builder install-app-deps",
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder -mwl",
+    "dist:win": "electron-builder --win nsis",
+    "dist:mac": "electron-builder --mac dmg",
+    "dist:linux": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {}
+}
